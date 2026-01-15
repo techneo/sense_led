@@ -115,9 +115,7 @@ int main(void) {
 ## Building
 
 Compile all source files and link with QNX I2C libraries:
-```bash
-gcc -o sense_led sense_led.c sense_graphics.c sense_text.c lib_i2c.c color_defs.c large_font_def.c
-```
+- Build in IDE
 
 ## File Structure
 
